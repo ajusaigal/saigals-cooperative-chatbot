@@ -1,0 +1,6 @@
+streamlit>=1.49,<2
+pymupdf>=1.24,<2
+openpyxl>=3.1,<4
+lxml>=5,<8
+openai-whisper==20250625
+numpy
