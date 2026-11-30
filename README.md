@@ -18,9 +18,13 @@ The Saigals Cooperative Society Customer Support Chatbot is a prototype that dem
 
 The chatbot supports **English and Malayalam**. Users can type their questions, use the on-screen English or Malayalam keyboard, or submit an audio recording. The audio feature converts speech into text so users can review or edit their question before sending it. This gives users several ways to interact with the same service.
 
-## Try the demo
+streamlit>=1.49,<2
+pymupdf>=1.24,<2
+openpyxl>=3.1,<4
+lxml>=5,<8
+openai-whisper==20250625
+numpy
 
-Start with a public enquiry such as `ATM in Kollam` or `Membership form`. To explore account-specific features, sign in using a demo member account and ask `I need FD details`, `Show my loans`, or `Mini statement`. The demo uses sample records and documents for testing.
 
 ## Customize for another organization
 
